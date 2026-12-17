@@ -73,7 +73,7 @@ The dataset contains the following columns:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/shaik-salma-18/Customer-Segmentation-Project.git
+https://github.com/syedsuhail17/Customer-Segmentation-Project.git
 ```
 
 ### Step 2: Open Project Folder
@@ -132,7 +132,7 @@ B.E. artificial intelligence and data science
 
 ## 🔗 GitHub Repository
 
-https://github.com/shaik-salma-18/Customer-Segmentation-Project
+https://github.com/syedsuhail17/Customer-Segmentation-Project.git
 
 ---
 
